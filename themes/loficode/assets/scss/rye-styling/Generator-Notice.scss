@@ -1,4 +1,4 @@
-/* Dark lofi with semi-transparent background and gradient links */
+/* Dark lofi with semi-transparent background and pink links */
 // Copyright 2025 Rye (itsrye.dev)
 
 @import url(https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css);
@@ -11,7 +11,39 @@
     :scope {
         @include card();
 
-        a {
+        p:first-child {
+            color: #ff6aff;
+
+            a:not([class]) {
+                color: #ff6aff;
+                background: none;
+                background-clip: initial;
+                -webkit-background-clip: initial;
+                -webkit-text-fill-color: #ff6aff;
+                text-decoration: none;
+                transition: color 0.3s ease;
+                filter: none;
+
+                &:hover,
+                &:focus-visible {
+                    color: #ff6aff;
+                    -webkit-text-fill-color: #ff6aff;
+                    text-decoration: underline;
+                    animation: none;
+                }
+            }
+
+            i {
+                color: var(--accent-primary);
+                filter: drop-shadow(0 0 2px var(--accent-primary));
+            }
+        }
+
+        p:nth-child(2) {
+            color: #ff6aff;
+        }
+
+        p:nth-child(2) a:not([class]) {
             @include PrettyLink;
         }
 
