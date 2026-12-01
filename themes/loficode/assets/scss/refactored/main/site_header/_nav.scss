@@ -3,11 +3,6 @@
 // copyright remains with Raising Pixels (original author) and under original license
 
 nav {
-    @media (max-width: 768px) {
-        grid-template-columns: 1fr auto;
-        gap: 0.5rem;
-    }
-
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 1rem;
@@ -16,12 +11,22 @@ nav {
     gap: 1rem;
     align-items: center;
 
+    @media (max-width: 768px) {
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 0.5rem;
+    }
+
     .nav-left {
         display: flex;
         align-items: center;
         gap: 1.5rem;
         min-width: 0;
         /* Allow shrinking */
+    }
+
+    .header-controls {
+        min-width: max-content;
+        flex-shrink: 0;
     }
 
     .back-link {
@@ -45,13 +50,22 @@ nav {
     }
 
     .nav-links {
-        @media (max-width: 768px) {
-            display: none;
-        }
-
         display: flex;
         gap: 2rem;
         list-style: none;
+
+        @media (max-width: 768px) {
+            grid-column: 1 / -1;
+            grid-row: 2;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 0.25rem;
+            padding-bottom: 0.25rem;
+
+            a {
+                padding: 0.35rem 0.75rem;
+            }
+        }
 
         a {
             text-decoration: none;

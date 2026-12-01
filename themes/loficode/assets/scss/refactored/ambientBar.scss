@@ -28,6 +28,7 @@
         @media(max-width: 768px) {
             padding: 0.75rem;
             gap: $gap/1.5;
+            flex-wrap: wrap;
         }
     }
 
@@ -35,6 +36,7 @@
         display: flex;
         align-items: center;
         gap: $gap;
+        flex-shrink: 0;
 
         @media (max-width: 768px) {
             gap: $gap/1.5;
@@ -46,6 +48,7 @@
             $hght: 42.5px;
             width: $wdth;
             height: $hght;
+            flex-shrink: 0;
             @include displayScreenAdjustment($wdth, $hght);
             border: 3px solid var(--border-color);
             padding: 0.3rem;
@@ -56,6 +59,9 @@
             @include displayTextSizeAdjustment($fontSize+0.125rem);
             color: var(--text-muted);
             position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
             box-shadow:
                 0 4px 0 var(--border-color),
                 0 4px 8px rgba(0, 0, 0, 0.2);
@@ -93,6 +99,8 @@
             }
 
             @media (max-width: 768px) {
+                width: $wdth;
+                height: $hght;
                 padding: 0.6rem;
                 font-size: $fontSize/1.25;
                 border-width: 2px;
@@ -113,6 +121,10 @@
         display: flex;
         align-items: center;
         gap: 0.5rem;
+        flex-shrink: 0;
+        @media (max-width: 768px) {
+            margin-inline: auto;
+        }
         @import 'ambientBar/equalizer';
         @import 'ambientBar/volumeSlider';
 
