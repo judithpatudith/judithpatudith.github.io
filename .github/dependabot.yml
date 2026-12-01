@@ -1,0 +1,14 @@
+version: 2
+updates:
+  # Keeps the SHA-pinned actions in .github/workflows/ current.
+  # Dependabot updates both the commit SHA and the "# vX.Y.Z" comment.
+  # Note: the Dart Sass version + checksum in pages.yml is not covered;
+  # bump SASS_VERSION and SASS_SHA256 by hand when needed.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
