@@ -1,10 +1,17 @@
 {{ define "main" }}
 <div class="container">
+  <style>
+    .cv-pdf {
+      border-radius: 16px;
+      overflow: hidden;
+    }
+  </style>
   <h1 class="section-title">{{ .Title }}</h1>
   {{ with resources.Get .Params.pdf }}
   {{ $pdf := . | fingerprint "md5" }}
   <p><a href="{{ $pdf.RelPermalink }}" download>Download the PDF</a></p>
   <object
+    class="cv-pdf"
     data="{{ $pdf.RelPermalink }}"
     type="application/pdf"
     style="width: 100%; height: 90vh; min-height: 800px; border: 0;"
