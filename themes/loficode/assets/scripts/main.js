@@ -335,6 +335,7 @@
       const li = document.createElement("li");
       const a = document.createElement("a");
       a.href = `#${heading.id}`;
+      a.className = "toc-link";
       if (heading.getAttribute("data-heading-text"))
         a.textContent = heading.getAttribute("data-heading-text");
       else
@@ -371,6 +372,7 @@
 
     tocLinks.forEach((link, i) => {
       link.classList.toggle("active", i === current);
+      link.classList.toggle("toc-unread", i > current);
     });
   }
 
@@ -1585,6 +1587,7 @@
         const li = document.createElement("li");
         const a = document.createElement("a");
         a.href = `#${heading.id}`;
+        a.className = "toc-link";
         a.textContent = heading.textContent;
         a.addEventListener("click", (e) => {
           e.preventDefault();
@@ -1639,6 +1642,7 @@
 
       tocLinks.forEach((link, i) => {
         link.classList.toggle("active", i === current);
+        link.classList.toggle("toc-unread", i > current);
       });
     }
 
