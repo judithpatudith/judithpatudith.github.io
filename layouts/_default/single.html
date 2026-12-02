@@ -1,7 +1,4 @@
 {{ define "main" }}
-<style>
-    .post-layout .post-content { transform: none !important; padding-top: 1.75rem; }
-</style>
 <!-- Full-screen post layout to match SPA overlay -->
 <!-- Keyboard Navigation by Rye -->
 {{ partial "keyboard-navigation-include-posts.html" . }}
@@ -25,12 +22,7 @@
                         <h4><a href="{{ .Permalink }}">{{ .Title }}</a></h4>
                         <div class="related-meta">
                             {{ .Date.Format "2006.01.02" }} •
-                            {{ $coffees := "" }}
-                            {{ $maxCups := 5 }}
-                            {{ $cupsToShow := .ReadingTime }}
-                            {{ if gt .ReadingTime $maxCups }}{{ $cupsToShow = $maxCups }}{{ end }}
-                            {{ range (seq $cupsToShow) }}{{ $coffees = print $coffees "☕" }}{{ end }}
-                            {{ $coffees }} {{ .ReadingTime }} min read
+                            {{ strings.Repeat (math.Min .ReadingTime 5 | int) "☕" }} {{ .ReadingTime }} min read
                         </div>
                     </div>
                     {{ end }}

@@ -2,7 +2,6 @@
 title: "Digital communication for the analog generation"
 description: "Technology is hard. Communication is hard. Put them together and you have a puzzle for the ages. The ages of 65+ especially.
 "
-featured_image: '/images/'
 date: 2019-04-23T06:59:22-07:00
 draft: true
 ---
