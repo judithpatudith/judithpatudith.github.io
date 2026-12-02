@@ -20,11 +20,9 @@
         {{ block "main" . }}{{ end }}
     </main>
 
-    {{ if not (and (eq .Type "posts") .IsPage) }}
     {{ partial "generator-notice.html" . }}
     {{ partial "footer.html" . }}
     {{ partial "ambient-bar.html" . }}
-    {{ end }}
 
     {{ with resources.Get "scripts/main.js" }}
     {{ with . | fingerprint }}
@@ -33,7 +31,5 @@
     {{ end }}
     {{ end }}
     {{ end }}
-
-    {{ partial "footer.html" . }}
 </body>
 </html>
