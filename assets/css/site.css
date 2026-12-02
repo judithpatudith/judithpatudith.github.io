@@ -17,6 +17,11 @@ footer:not(.ambient-bar) { position: relative; }
 .home-description { max-width: 640px; margin: 0 auto 2.5rem; text-align: center; font-size: 1.05rem; line-height: 1.7; color: var(--text-primary); }
 .home-description p { margin: 0 0 1rem; }
 
+/* Post cards (home and /posts): the theme's .post-content rule is meant for
+   full post pages; its auto margins shrink and center each card's text by
+   its own width, so cards were indented unevenly. */
+.post-item .post-content { margin: 0; }
+
 /* Posts render as a full page, not the theme's sliding overlay. */
 .post-layout .post-content { transform: none !important; padding-top: 1.75rem; }
 
