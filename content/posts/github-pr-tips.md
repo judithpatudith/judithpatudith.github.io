@@ -1,6 +1,5 @@
 ---
 title: "GitHub: 10 Tips for Good Pull Requests"
-featured_image: '/images/vidar-nordli-mathisen-593129-unsplash.jpg'
 date: 2019-02-17T09:11:40-08:00
 draft: false
 summary: Learn how to write pull requests that are easy to review and accept.

@@ -1,0 +1,29 @@
+/* Site-specific styles layered on top of the loficode theme.
+   Loaded in <head> after the theme's stylesheets (see baseof.html). */
+
+/* Header: site title next to the logo. */
+.site-title-link { color: inherit; text-decoration: none; font-weight: 600; font-size: 1.15rem; white-space: nowrap; }
+.site-title-link:hover { text-decoration: underline; }
+
+/* The theme positions the footer absolutely, which drops it out of
+   the body's bottom padding and under the fixed ambient-sound bar.
+   :not() lifts specificity above the theme's scoped rule. */
+footer:not(.ambient-bar) { position: relative; }
+/* Match the theme's pink copyright and credits lines. */
+.site-last-modified { color: #ff6aff; }
+
+/* Home page */
+.tagline-emoji { font-style: normal; display: inline-block; }
+.home-description { max-width: 640px; margin: 0 auto 2.5rem; text-align: center; font-size: 1.05rem; line-height: 1.7; color: var(--text-primary); }
+.home-description p { margin: 0 0 1rem; }
+
+/* Post cards (home and /posts): the theme's .post-content rule is meant for
+   full post pages; its auto margins shrink and center each card's text by
+   its own width, so cards were indented unevenly. */
+.post-item .post-content { margin: 0; }
+
+/* Posts render as a full page, not the theme's sliding overlay. */
+.post-layout .post-content { transform: none !important; padding-top: 1.75rem; }
+
+/* CV page */
+.cv-pdf { width: 100%; height: 90vh; min-height: 800px; border: 0; border-radius: 16px; overflow: hidden; }
