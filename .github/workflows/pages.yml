@@ -4,15 +4,22 @@ on:
   push:
     branches:
       - main
+  # Build (but don't deploy) every PR into main, so a broken build
+  # shows up as a failing check before merging.
+  pull_request:
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
   contents: read
   pages: read
 
+# Deploys share one queue and never cancel each other; each PR gets its
+# own group, and a new push to the PR cancels its older build.
 concurrency:
-  group: pages
-  cancel-in-progress: false
+  group: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.pull_request.number) || 'pages' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
@@ -41,18 +48,24 @@ jobs:
           echo "${RUNNER_TEMP}/dart-sass" >> "$GITHUB_PATH"
 
       - name: Configure Pages
+        if: github.event_name != 'pull_request'
         id: pages
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
 
       - name: Build
-        run: hugo --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+        env:
+          # PR builds skip Configure Pages, so fall back to the live URL.
+          BASE_URL: ${{ steps.pages.outputs.base_url || 'https://judithpatudith.github.io' }}
+        run: hugo --minify --baseURL "${BASE_URL}/"
 
       - name: Upload site
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: ./public
 
   deploy:
+    if: github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
     permissions:
