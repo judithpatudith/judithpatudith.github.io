@@ -20,11 +20,17 @@
         {{ block "main" . }}{{ end }}
     </main>
 
-    {{ if not (and (eq .Type "posts") .IsPage) }}
     {{ partial "generator-notice.html" . }}
+    <style>
+        /* The theme positions the footer absolutely, which drops it out of
+           the body's bottom padding and under the fixed ambient-sound bar.
+           :not() lifts specificity above the theme's scoped rule. */
+        footer:not(.ambient-bar) { position: relative; }
+        /* Match the theme's pink copyright and credits lines. */
+        .site-last-modified { color: #ff6aff; }
+    </style>
     {{ partial "footer.html" . }}
     {{ partial "ambient-bar.html" . }}
-    {{ end }}
 
     {{ with resources.Get "scripts/main.js" }}
     {{ with . | fingerprint }}
@@ -33,7 +39,5 @@
     {{ end }}
     {{ end }}
     {{ end }}
-
-    {{ partial "footer.html" . }}
 </body>
 </html>
