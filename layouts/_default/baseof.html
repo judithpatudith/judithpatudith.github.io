@@ -21,6 +21,12 @@
     </main>
 
     {{ partial "generator-notice.html" . }}
+    <style>
+        /* The theme positions the footer absolutely, which drops it out of
+           the body's bottom padding and under the fixed ambient-sound bar.
+           :not() lifts specificity above the theme's scoped rule. */
+        footer:not(.ambient-bar) { position: relative; }
+    </style>
     {{ partial "footer.html" . }}
     {{ partial "ambient-bar.html" . }}
 
