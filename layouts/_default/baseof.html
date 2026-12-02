@@ -14,9 +14,7 @@
     <div role="progressbar" class="reading-progress"></div>
     {{ end }}
 
-    {{ if not (and (eq .Type "posts") .IsPage) }}
     {{ partial "header.html" . }}
-    {{ end }}
 
     <main>
         {{ block "main" . }}{{ end }}

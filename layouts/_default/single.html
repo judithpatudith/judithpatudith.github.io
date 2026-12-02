@@ -1,41 +1,13 @@
 {{ define "main" }}
 <style>
-    .post-overlay-nav { display: flex; gap: 2rem; margin-left: auto; margin-right: 1.5rem; align-items: center; }
-    .post-overlay-nav-link { color: inherit; text-decoration: none; font-weight: 500; }
-    .post-overlay-nav-link:hover { text-decoration: underline; }
     .post-layout .post-content { transform: none !important; padding-top: 1.75rem; }
-    @media (max-width: 768px) {
-        .post-overlay-header { flex-wrap: wrap; row-gap: 0.25rem; }
-        .post-overlay-nav { order: 3; flex: 0 0 100%; justify-content: center; flex-wrap: wrap; gap: 0.25rem; margin: 0; }
-        .post-overlay-nav-link { padding: 0.35rem 0.75rem; }
-    }
 </style>
 <!-- Full-screen post layout to match SPA overlay -->
 <!-- Keyboard Navigation by Rye -->
 {{ partial "keyboard-navigation-include-posts.html" . }}
-{{ partial "widgets/floating-theme-toggle.html" . }}
 <div class="post-overlay active">
     <div class="post-overlay-backdrop"></div>
     <div class="post-overlay-content" style="position: relative; min-height: 100vh; padding: 0; transform: translateY(0);">
-        <div class="post-overlay-header">
-            <div class="post-overlay-title">
-                {{ partial "logo.html" . }}
-                <a href="/" class="overlay-site-title">{{ .Site.Title }}</a>
-            </div>
-            <nav class="post-overlay-nav" aria-label="Main">
-                {{ range .Site.Menus.main }}
-                <a href="{{ .URL | absLangURL }}" class="post-overlay-nav-link">{{ .Name }}</a>
-                {{ end }}
-            </nav>
-            <button 
-                class="post-overlay-close" 
-                id="ry_close_post"
-                aria-label="Close post"
-                onclick="window.location.href='/'"
-            >
-                <i class="fas fa-times"></i>
-            </button>
-        </div>
         <div class="post-layout">
         <article class="post-content">
             {{ partial "post/header.html" . }}
