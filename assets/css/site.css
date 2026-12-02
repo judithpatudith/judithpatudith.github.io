@@ -51,3 +51,16 @@ span.coffee-cups { font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Col
 @media (max-width: 768px) {
   body { padding-bottom: calc(110px + env(safe-area-inset-bottom, 0px)); }
 }
+
+/* Search popup: the theme fades the whole popup to 85% (text included) and
+   gives it and its results list see-through backgrounds, so page content
+   showed through and made results hard to read. Make it fully opaque, using
+   solid versions of the theme's own background colors. The #id outranks the
+   theme's @scope rule; the theme forces its fade with !important, so the
+   opacity here needs it too. */
+#searchForm.active { opacity: 1 !important; background: #fff; }
+#searchForm .search-input-wrapper,
+#searchForm .search-results { background: #fff; }
+[data-theme="dark"] #searchForm.active { background: #1a0b2e; }
+[data-theme="dark"] #searchForm .search-input-wrapper,
+[data-theme="dark"] #searchForm .search-results { background: #2a194b; }
