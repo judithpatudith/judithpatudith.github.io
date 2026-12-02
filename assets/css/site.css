@@ -27,3 +27,21 @@ footer:not(.ambient-bar) { position: relative; }
 
 /* CV page */
 .cv-pdf { width: 100%; height: 90vh; min-height: 800px; border: 0; border-radius: 16px; overflow: hidden; }
+
+/* Footer icon row (tags, RSS, QR, citation).
+   The theme centers it with justify-self, which Safari ignores outside
+   grid/flex layouts, so on iPhones the row hugged the left edge.
+   Auto margins center a fit-content box everywhere. */
+.footer-bar { margin-left: auto; margin-right: auto; }
+/* Footer links paint their text with a gradient clipped to the text and a
+   transparent fill. Safari doesn't carry that gradient into the icon inside
+   the link, so the # and RSS icons were invisible on iPhones. Give the
+   icons a solid fill that matches the QR and quote buttons. */
+.footer-bar a i { -webkit-text-fill-color: var(--accent-primary); color: var(--accent-primary); }
+
+/* The fixed ambient-sound bar wraps to two rows on phones (about 86px tall),
+   but the theme cuts the body's bottom padding to 60px there, so the bar
+   covered the end of the footer. Leave room for it plus the home indicator. */
+@media (max-width: 768px) {
+  body { padding-bottom: calc(110px + env(safe-area-inset-bottom, 0px)); }
+}
