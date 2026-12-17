@@ -1,5 +1,7 @@
 {{ define "main" }}
 <div class="container">
+  {{/* Hidden page heading for screen readers and crawlers; the photo and tagline carry it visually. */}}
+  <h1 class="visually-hidden">{{ .Site.Title }}</h1>
   <div class="author-profile-section">
     <div class="profile-photo-container">
       <img
