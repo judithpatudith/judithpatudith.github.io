@@ -1,3 +1,9 @@
 public/
 resources/_gen/
 .hugo_build.lock
+
+# macOS Finder metadata
+.DS_Store
+
+# Local Claude Code settings (e.g. the dev-server launch config)
+.claude/

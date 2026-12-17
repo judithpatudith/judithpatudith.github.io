@@ -5,6 +5,7 @@
 <title>{{ if .IsHome }}{{ .Site.Title }}{{ with .Site.Params.homeTitleSuffix }} - {{ . }}{{ end }}{{ else }}{{ .Title }} - {{ .Site.Title }}{{ end }}</title>
 
 {{ partial "head/includes.html" . }}
+{{ partial "head/social-image.html" . }}
 {{ partial "head/jsonld.html" . }}
 
 <!-- Styles -->

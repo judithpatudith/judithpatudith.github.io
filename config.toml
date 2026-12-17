@@ -3,6 +3,8 @@ locale = "en-us"
 title = "Judith Malnick"
 theme = "loficode"
 enableRobotsTXT = true
+# Last-modified dates (sitemap, JSON-LD) come from each file's latest git commit.
+enableGitInfo = true
 
 [params]
   description = "I am a mental health counseling master's student. Learn about counseling with me as I go through school."
@@ -43,6 +45,15 @@ enableRobotsTXT = true
   isPlainText = true
   notAlternative = true
 
-# The theme's home outputs, plus llms.
+# The theme's outputs, plus llms (home) and markdown (pages).
 [outputs]
   home = ["html", "json", "pages", "rss", "atom", "amp", "llms"]
+  page = ["html", "rss", "atom", "amp", "markdown"]
+
+# A Markdown copy of each page (index.md next to index.html) for AI agents,
+# linked from the page's <head> as rel="alternate" (layouts/_default/single.markdown.md).
+[outputFormats.markdown]
+  mediaType = "text/markdown"
+  baseName = "index"
+  isPlainText = true
+  rel = "alternate"

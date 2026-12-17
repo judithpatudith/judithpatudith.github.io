@@ -1,0 +1,6 @@
+{{- /* Site override of the theme's Twitter card: use the small "summary" card
+       when the only image is the square profile photo (layouts/partials/head/social-image.html). */ -}}
+<meta name="twitter:card" content="{{ if .Params.featuredImage }}summary_large_image{{ else }}summary{{ end }}" />
+<meta name="twitter:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}" />
+<meta name="twitter:description" content="{{ if .Description }}{{ .Description | truncate 160 }}{{ else if .IsHome }}{{ .Site.Params.description | truncate 160 }}{{ else }}{{ .Summary | plainify | truncate 160 }}{{ end }}" />
+{{ with .Params.featuredImage }}<meta name="twitter:image" content="{{ . | absURL }}" />{{ end }}

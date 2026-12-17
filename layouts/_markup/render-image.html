@@ -1,0 +1,18 @@
+{{- /* Site override of the theme's image hook: adds width/height so the page
+       doesn't jump while images load, and decoding="async". Page-resource
+       images still use the theme's own hook logic. */ -}}
+{{- $image := .Page.Resources.GetMatch .Destination -}}
+{{- $w := 0 }}{{ $h := 0 -}}
+{{- if $image -}}
+  {{- $w = $image.Width }}{{ $h = $image.Height -}}
+{{- else if and (hasPrefix .Destination "/") (fileExists (path.Join "static" .Destination)) -}}
+  {{- with imageConfig (path.Join "static" .Destination) }}{{ $w = .Width }}{{ $h = .Height }}{{ end -}}
+{{- end -}}
+{{- $src := .Destination | safeURL }}{{ with $image }}{{ $src = .RelPermalink }}{{ end -}}
+<span class="rendered-image"><span class="image-inline">
+<img src="{{ $src }}"
+  {{- with .PlainText }} alt="{{ . }}"{{ else }} alt=""{{ end }}
+  {{- with .Title }} title="{{ . }}"{{ end }}
+  {{- if $w }} width="{{ $w }}" height="{{ $h }}"{{ end }}
+  class="post-image" loading="lazy" decoding="async">
+</span></span>
