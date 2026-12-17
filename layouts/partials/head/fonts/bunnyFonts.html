@@ -1,0 +1,7 @@
+{{/* Site override: self-host the theme's three fonts (static/fonts, from Fontsource,
+     SIL Open Font License) instead of loading them from fonts.bunny.net.
+     Each is one variable-weight file covering all the weights the theme uses. */}}
+<link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+{{ with resources.Get "css/fonts.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous">
+{{ end }}

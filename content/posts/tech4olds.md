@@ -4,6 +4,7 @@ description: "Technology is hard. Communication is hard. Put them together and y
 "
 date: 2019-04-23T06:59:22-07:00
 draft: true
+tags: ["communication"]
 ---
 
 ## Who is the analog generation?
