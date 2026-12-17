@@ -1,0 +1,8 @@
+{{/* Site override: per-item feed license, matching assets/rsl/license.rsl. */}}
+<rsl:content url="{{ .Permalink }}">
+    <rsl:license>
+        <rsl:permits type="usage">search ai-index ai-input human-read human-display human-copy</rsl:permits>
+        <rsl:prohibits type="usage">ai-train</rsl:prohibits>
+        <rsl:permits type="user">personal non-commercial government educational</rsl:permits>
+    </rsl:license>
+</rsl:content>

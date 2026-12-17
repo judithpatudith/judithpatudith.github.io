@@ -2,6 +2,7 @@ baseURL = "https://judithpatudith.github.io/"
 locale = "en-us"
 title = "Judith Malnick"
 theme = "loficode"
+enableRobotsTXT = true
 
 [params]
   description = "Why does it work like that?"

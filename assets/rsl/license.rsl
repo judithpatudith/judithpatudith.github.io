@@ -1,0 +1,13 @@
+<!-- Site license for automated use. Overrides the theme's "prohibit all AI" default. -->
+<rsl xmlns="https://rslstandard.org/rsl">
+  <content url="/">
+    <license>
+      <!-- OK: search indexing, AI search answers, and agents reading pages. -->
+      <permits type="usage">search ai-index ai-input</permits>
+      <!-- Not OK: using this content to train AI models. -->
+      <prohibits type="usage">ai-train</prohibits>
+      <permits type="user">non-commercial education personal government</permits>
+      <permits type="geo">US EU</permits>
+    </license>
+  </content>
+</rsl>
