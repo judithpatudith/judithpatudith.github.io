@@ -4,7 +4,7 @@
 // Copyright 2025 Rye (itsrye.dev)
 @import 'mixins/PrettyLinks';
 @import 'mixins/coloredSocialIcon';
-@import url('https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css');
+/* Devicon icon font removed: it was only used for one logo in the footer credit. */
 
 @scope {
     :scope {

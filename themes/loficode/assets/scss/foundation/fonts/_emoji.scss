@@ -11,14 +11,16 @@
     }
 }
 
+// Color emoji use the device's own emoji font (Noto Color Emoji is no longer
+// downloaded from fonts.bunny.net).
 @mixin color-emoji-font {
-    font-family: 'Noto Color Emoji', 'Noto Emoji', sans-serif;
+    font-family: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', 'Noto Emoji', sans-serif;
     @media(prefers-reduced-data: reduce) {
         font-family: sans-serif;
     }
 
     @media(prefers-reduced-data: no-preference) {
-        font-family: 'Noto Color Emoji', 'Noto Emoji', sans-serif;
+        font-family: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', 'Noto Emoji', sans-serif;
         font-weight: 400;
     }
 }

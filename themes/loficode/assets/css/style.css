@@ -1,5 +1,5 @@
 /* Import the full styles from our design */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap');
+/* Inter, Orbitron and JetBrains Mono are self-hosted: see assets/css/fonts.css in the site. */
 
 
 /* Ensure consistent background for all page types */
