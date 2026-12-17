@@ -55,7 +55,7 @@
         Hugo
     </atom:generator>
     {{ $iconpath := .Site.Params.icon | default "images/favicon/default.ico" }}{{ with resources.Get $iconpath }} {{ with . | fingerprint }}{{ with resources.Copy "/rye/rss/images/favicon.ico" . | fingerprint }}<atom:icon integrity="{{ .Data.Integrity }}">{{ .Permalink }}</atom:icon>{{ end }}{{ end }}{{ end }}
-    <language> {{ site.Language.LanguageCode }} </language>
+    <language> {{ site.Language.Locale }} </language>
     {{ with $authorEmail }} <managingEditor>{{.}}{{ with $authorName }} ({{ . }}){{ end }}</managingEditor>{{ end }}
     {{ with $authorEmail }} <webMaster>{{ . }}{{ with $authorName }} ({{ . }}){{ end }}</webMaster> {{ end }}
     {{ with .Site.Copyright }}<copyright>{{ . }}</copyright>{{ end }}

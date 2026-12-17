@@ -1,3 +1,4 @@
+@use "../foundation/color-compat" as *;
 // Styles for better link appearance
 
 @import '../foundation/colors';
@@ -28,12 +29,12 @@ a {
 
             // Visited state
             &:visited {
-                background: darken($lightLinkbuttonBgColor, 10%);
+                background: darken-clamped($lightLinkbuttonBgColor, 10%);
             }
 
             // Active state
             &:active {
-                background: lighten($lightLinkbuttonBgColor, 20%);
+                background: lighten-clamped($lightLinkbuttonBgColor, 20%);
             }
         }
     }

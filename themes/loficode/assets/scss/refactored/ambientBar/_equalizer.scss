@@ -1,3 +1,4 @@
+@use "sass:math";
 // refactored version 
 
 @import '../keyframes/equalizer';
@@ -15,7 +16,7 @@
     animation-delay: $animationdelay;
     animation-duration : $animationduration;
     @media (max-width: 768px) {
-        height: $height/1.5;
+        height: math.div($height, 1.5);
     }
 }
 

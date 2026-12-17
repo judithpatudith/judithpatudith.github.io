@@ -1,3 +1,4 @@
+@use "sass:math";
 // refactored version of the styling for ambient bar
 
 @import 'ambientBar/mixins';
@@ -27,7 +28,7 @@
 
         @media(max-width: 768px) {
             padding: 0.75rem;
-            gap: $gap/1.5;
+            gap: math.div($gap, 1.5);
             flex-wrap: wrap;
         }
     }
@@ -39,7 +40,7 @@
         flex-shrink: 0;
 
         @media (max-width: 768px) {
-            gap: $gap/1.5;
+            gap: math.div($gap, 1.5);
         }
 
         .ambient-icon {
@@ -102,7 +103,7 @@
                 width: $wdth;
                 height: $hght;
                 padding: 0.6rem;
-                font-size: $fontSize/1.25;
+                font-size: math.div($fontSize, 1.25);
                 border-width: 2px;
                 box-shadow:
                     0 3px 0 var(--border-color),

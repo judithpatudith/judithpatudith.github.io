@@ -1,3 +1,4 @@
+@use "../foundation/color-compat" as *;
 @import '../foundation/colors';
 
 .citation-hidden{
@@ -48,9 +49,9 @@
         }
     }
     #bibtex-copy{
-        background: darken($darkAccentPrimary, 10%);
+        background: darken-clamped($darkAccentPrimary, 10%);
         border: none;
-        color: lighten($darkTextPrimary, 20%);
+        color: lighten-clamped($darkTextPrimary, 20%);
         padding: 0.5rem 1rem;
         border-radius: 4px;
         cursor: copy;
