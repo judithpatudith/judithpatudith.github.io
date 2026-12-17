@@ -40,6 +40,26 @@ footer:not(.ambient-bar) { position: relative; }
 .post-body blockquote > :first-child { margin-top: 0; }
 .post-body blockquote > :last-child { margin-bottom: 0; }
 
+/* Floated images: put {.float-right} on the line under an image and its
+   credit in a post, and the text wraps around them. The theme caps image
+   height at 400px and adds margins meant for stacked images, so undo those
+   here. On phones the image stacks above the text again. */
+.post-body .float-right {
+  float: right;
+  width: min(40%, 280px);
+  margin: 0.25rem 0 1rem 1.5rem;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+.post-body .float-right .rendered-image,
+.post-body .float-right .rendered-image .image-inline { display: block; margin: 0 0 0.4rem; min-width: 0; max-width: none; max-height: none; }
+.post-body .float-right .rendered-image .post-image { width: 100%; height: auto; min-width: 0; max-width: 100%; max-height: none; }
+/* Keep a float inside its own section. */
+.post-body h2 { clear: both; }
+@media (max-width: 600px) {
+  .post-body .float-right { float: none; width: auto; max-width: 320px; margin: 1.5rem auto; }
+}
+
 /* CV page */
 .cv-pdf { width: 100%; height: 90vh; min-height: 800px; border: 0; border-radius: 16px; overflow: hidden; }
 
