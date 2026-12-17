@@ -13,13 +13,14 @@
     {{ end }}
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
     {{ if not .IsHome }}
-    <div role="progressbar" class="reading-progress"></div>
+    <div class="reading-progress" aria-hidden="true"></div>
     {{ end }}
 
     {{ partial "header.html" . }}
 
-    <main>
+    <main id="main-content" tabindex="-1">
         {{ block "main" . }}{{ end }}
     </main>
 

@@ -18,15 +18,16 @@
     <div class="search-form-container" id="searchForm">
         <div class="search-form">
             <div class="search-input-wrapper">
-                <input type="text" id="searchInput" placeholder="Search posts..." autocomplete="off">
-                <button class="search-submit" type="button">
-                    <span>🔍</span>
+                <label for="searchInput" class="visually-hidden">Search posts</label>
+                <input type="search" id="searchInput" placeholder="Search posts..." autocomplete="off">
+                <button class="search-submit" type="button" aria-label="Search">
+                    <span aria-hidden="true">🔍</span>
                 </button>
-                <button class="search-close" type="button">
-                    <span>✕</span>
+                <button class="search-close" type="button" aria-label="Close search">
+                    <span aria-hidden="true">✕</span>
                 </button>
             </div>
-            <div class="search-results" id="searchResults"></div>
+            <div class="search-results" id="searchResults" aria-live="polite"></div>
         </div>
     </div>
 </header>

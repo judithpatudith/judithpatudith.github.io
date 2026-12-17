@@ -6,7 +6,7 @@
 
 ## Blog posts
 {{ range where .Site.RegularPages "Section" "posts" }}
-- [{{ .Title }}]({{ .Permalink }}) ({{ .PublishDate.Format "2006-01-02" }}): {{ .Description | default .Summary | plainify | htmlUnescape | strings.TrimSpace }}
+- [{{ .Title }}]({{ .Permalink }}) ({{ .PublishDate.Format "2006-01-02" }}{{ with .OutputFormats.Get "markdown" }}, [Markdown]({{ .Permalink }}){{ end }}): {{ .Description | default .Summary | plainify | htmlUnescape | strings.TrimSpace }}
 {{- end }}
 
 ## About
