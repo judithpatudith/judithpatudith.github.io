@@ -1,0 +1,4 @@
+{{/* Site override: link our own license (AI answers yes, AI training no) at a stable URL, /license.rsl. */}}
+{{ with resources.Get "rsl/license.rsl" }}
+<link rel="license" type="application/rsl+xml" href="{{ .Permalink }}" />
+{{ end }}
