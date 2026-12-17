@@ -5,7 +5,8 @@ theme = "loficode"
 enableRobotsTXT = true
 
 [params]
-  description = "Why does it work like that?"
+  description = "I am a mental health counseling master's student. Learn about counseling with me as I go through school."
+  homeTitleSuffix = "Counseling student and former tech educator"
   tagline = "I'm learning about counseling.  \nLearn with me 💖"
   favicon = "Hi_profile.png"
 
@@ -34,3 +35,14 @@ enableRobotsTXT = true
   name = "Curriculum vitae"
   url = "/cv/"
   weight = 20
+
+# /llms.txt: a plain Markdown guide to the site for AI agents (layouts/index.llms.txt).
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
+# The theme's home outputs, plus llms.
+[outputs]
+  home = ["html", "json", "pages", "rss", "atom", "amp", "llms"]

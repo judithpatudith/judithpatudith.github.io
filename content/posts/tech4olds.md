@@ -6,17 +6,17 @@ date: 2019-04-23T06:59:22-07:00
 draft: true
 ---
 
-# Who is the analog generation?
+## Who is the analog generation?
 
 If typing was a skill you learned in a class, you probably belong to the last analog generation: the last generation who became adults when instantaneous communication was only possible by voice. If the most natural way for you to ask someone a quick question is to call them on the phone, you might belong to the analog generation.
 
-# What makes digital communication different?
+## What makes digital communication different?
 
 With the rise of email, instant messenger, social media, direct messaging, and video calls we have more ways than ever to get in touch with people. Most of these forms of communication look kind of similar to things you're familiar with, like mail or the phone, but they are not all interchangeable with traditional channels, or with each other.  
 
 Digital natives (people who grew up with instantaneous, text-based communication) use these channels in different ways in order to keep their messages organized, maintain personal boundaries, and to stay safe on the internet. These systems can look arbitrary to older people, but they are governed by some common principles, which I hope to explain below.
 
-# Why should I care about the norms of digital communication?
+## Why should I care about the norms of digital communication?
 
 The short answer: to get a hold of your kids, grand kids, nieces, and nephews, and to avoid hurt feelings and miscommunication.
 
@@ -24,7 +24,7 @@ If you have ever waited weeks to get a response to a Facebook message, only to g
 
 Even worse, you may have gotten back a frustrated reply from a digital native saying “please don’t contact me this way.” Why should your well-meaning message on a shiny new communication platform garner such a strong response? Because you haven't conformed to the norms that young people have put in place to stay safe: the norms of digital communication.
 
-## Stranger danger in the digital age
+### Stranger danger in the digital age
 
 Staying safe on the internet is a very different skill than staying safe in real life. If you are a parent, you probably taught your children “stranger danger” when they were young. The idea was that strangers who talk to children might be dangerous, and you wanted to give your kids a sense of caution around people they don’t know.
 
@@ -36,7 +36,7 @@ These traits are all signs to a digital native that they shouldn’t interact wi
 
 To compound things even further, people who don’t recognize these danger signs are more likely to get hacked and pass on dangerous content. When you get a slow or annoyed response from a digital native, part of the feeling contributing to that response could be fear. Sending a message with one or more of these warning signs is the equivalent of asking you kid out lunch and picking them up in a black, unmarked van while wearing a clown mask. Stranger danger.
 
-## Information overload
+### Information overload
 
 Digital natives are used to being bombarded with messages and alerts from every direction. They manage this chaos by ignoring messages that aren’t from humans, putting off complex responses till later, and turning off notifications that don't require an immediate response.
 
@@ -52,7 +52,7 @@ Considering the following factors might make ignoring pop-ups or disabling notif
 
   You can probably even ignore calls from unknown phone numbers. The really important people in your life should be in your phone contacts, and strangers with urgent messages will either call back a second time or leave a voicemail.
 
-## Where were we talking about that?
+### Where were we talking about that?
 
 Organizing digital information is very different than organizing hard-copy information. When you want to save a letter someone send you, you only have a few options for how to file the letter so you can find it again (maybe based on date, or alphabetically by the sender’s name).
 
@@ -60,13 +60,13 @@ But if you send a digital message on the right platform you will be able to sear
 
 The only factor that search can't span is a channel (you can't search your email and Facebook wall all at once for example). Because of this limitation, it's important to think about what kind of content you send over what channel.
 
-### Important information
+#### Important information
 
 When sending messages to digital natives, the first thing to consider is whether or not you expect them to find your message again in the future. If you do think they will need to reference your message (because you’re planning an event, or having a significant conversation) it’s best to send the message on a searchable channel---probably email.
 
 Email can be marked as unread, which lets digital natives read your message and then save it for later when they have time to respond properly. Keep in mind that email is personal. When digital natives get emails, they expect that those emails will be relevant to them (not spam, jokes, or broadcasts).
 
-#### An aside about photos
+##### An aside about photos
 
 I said that if you want someone to be able to find your message again you should use email, but the exception to this rule is photos. Photos don't display well in email, are hard to search for, and usually come as attachments which make digital natives wary of opening them at all.
 
@@ -74,29 +74,29 @@ If you want to share a photo, post it on social media and tag the people in the 
 
 Don't tag people who aren't in the photo; they will probably see your post in their feed, on their own time. If a picture is very relevant to someone who isn't in it (maybe you baked a cake with their name on it, or are wearing a shit they just gave you and you want to say thanks) you can mention them in the post. Don't tag them in the picture.
 
-### Playful communications
+#### Playful communications
 
 If you don’t think the recipient will need to find your message again, the next thing to consider is whether or not the message you want to send is specifically and only for them.
 
-#### Stuff you just like
+##### Stuff you just like
 
 If you find something funny but it doesn't remind you of anyone in particular, post it on your own Facebook, Instagram, or Twitter feed. Don’t mention anyone else in the post unless the post reminds you specifically of them. Without mentions, your social media posts don’t alert anyone, but your followers will see and appreciate your posts on their own time when they aren’t busy.
 
-#### Safe-for-work content for someone specific
+##### Safe-for-work content for someone specific
 
 If the message you want to send is intended for someone specific, but doesn't need to be private, you can post it on their social media feed or mention them in your post. Keeping messages like this public allows other people to engage with the post too, which is why social media has gained popularity. This is great way to share articles, for example. Not only can the recipient read the article, they can also discuss it with you and their friends.
 
-#### Unimportant private communications
+##### Unimportant private communications
 
 If your message is disposable, personal, and private, this is a good use case for social media direct messages, including Facebook or Instagram messenger. For example, if you find an off-color joke on Facebook that you want to share with your significant other, that’s a good use case for Facebook messenger.
 
 Use direct messages sparingly. Social media messages can interrupt someone with a notification, so it’s best to use it when you want to privately tell the recipient “I’m thinking of you now”. Messages here might be time sensitive, but shouldn’t be important.
 
-### Don't mix messages
+#### Don't mix messages
 
 Try not to mix real messages and spam on the same platform. When you send spam, memes, or non-personalized information directly to people, they will pay less attention to your messages. If you then follow up on the same platform with real information they could ignore it, assuming its spam. If you send memes over email, recipients might not feel safe opening your emails because they could contain dangerous content or attachments.  
 
-# Key take aways
+## Key take aways
 
 So, what steps can you take to be a better digital communicator?
 
