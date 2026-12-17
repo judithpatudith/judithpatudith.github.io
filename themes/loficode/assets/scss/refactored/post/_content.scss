@@ -1,3 +1,4 @@
+@use "sass:math";
 // refactored to scss by Rye
 // copyright remains with Raising Pixels (original author) and under original license
 
@@ -26,8 +27,8 @@ $paddingRight: 25px;
     margin: 0 auto;
 
     @media(max-width: 700px){
-        padding-left: $paddingLeft/2;
-        padding-right: $paddingRight/2;
+        padding-left: math.div($paddingLeft, 2);
+        padding-right: math.div($paddingRight, 2);
     }
 
     @media(prefers-reduced-transparency: reduce){

@@ -1,0 +1,15 @@
+// Drop-in replacements for Sass's deprecated darken()/lighten() (removed in
+// Dart Sass 3). Unlike color.adjust(), these clamp lightness to 0-100%
+// exactly as the old functions did, so the compiled CSS is unchanged.
+@use "sass:color";
+@use "sass:math";
+
+@function darken-clamped($color, $amount) {
+    $l: color.channel($color, "lightness", $space: hsl);
+    @return color.change($color, $lightness: math.max(0%, $l - $amount), $space: hsl);
+}
+
+@function lighten-clamped($color, $amount) {
+    $l: color.channel($color, "lightness", $space: hsl);
+    @return color.change($color, $lightness: math.min(100%, $l + $amount), $space: hsl);
+}

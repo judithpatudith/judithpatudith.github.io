@@ -1,3 +1,4 @@
+@use "../foundation/color-compat" as *;
 // Styling for RSS Button
 @import '../foundation/colors';
 @import '../foundation/simpleAnimations';
@@ -16,12 +17,12 @@
 
     &:hover,
     &:focus-visible {
-        background: darken($lightAccentPrimary, 5%);
+        background: darken-clamped($lightAccentPrimary, 5%);
         @include scaleUpCenter;
     }
 
     &:active {
-        background: darken($lightAccentPrimary, 10%);
+        background: darken-clamped($lightAccentPrimary, 10%);
     }
 
     .rss-icon {
