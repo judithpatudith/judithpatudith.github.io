@@ -4,6 +4,7 @@ date: 2026-12-17T09:00:00-08:00
 draft: false
 summary: How I chose between a CMHC and an MFT program, and why I'm adding a sex therapy certificate.
 tags: ["grad school", "counseling"]
+featuredImage: "/images/elena-mozhvilo-j06gLuKK0GM-unsplash.jpg"
 ---
 Lots of different master's degrees can prepare you to become a licensed mental health professional in Washington State. I'm planning to get a master's in Clinical Mental Health Counseling (CMHC). But I also want to get a certificate in sex therapy, which is offered through Antioch's Couples and Family Therapy (CFT) program in a separate department from CMHC. 
 
@@ -16,6 +17,9 @@ The TL;DR is that, as far as I can tell, in Washington the flavor of your mental
 So, choose a program that will cover the most common approaches you would like to use with your clients, and get additional training or certification to cover any gaps. Mental health practitioners [on Reddit](https://www.reddit.com/r/therapists/comments/tdo7gp/grad_school_ms_in_clinical_mental_health/) 😛 recommend reviewing the program curriculum to choose the right degree for you. I did that for Antioch's CMHC and CFT programs, and these are my conclusions.
 
 I ended up choosing a CMHC program after this research because of its broad survey of topics and its orientation toward adults as individuals. 
+
+![A small brass balance scale with two hanging pans on pink and teal painted wood](/images/elena-mozhvilo-j06gLuKK0GM-unsplash.jpg)
+_[Photo by Elena Mozhvilo on Unsplash](https://unsplash.com/photos/j06gLuKK0GM)_
 
 ## CMHC (Clinical Mental Health Counseling) programs
 
