@@ -1,0 +1,21 @@
+# {{ .Site.Params.author.name }}
+
+> {{ .Site.Params.description }}
+
+{{ .RawContent | strings.TrimSpace }}
+
+## Blog posts
+{{ range where .Site.RegularPages "Section" "posts" }}
+- [{{ .Title }}]({{ .Permalink }}) ({{ .PublishDate.Format "2006-01-02" }}): {{ .Description | default .Summary | plainify | htmlUnescape | strings.TrimSpace }}
+{{- end }}
+
+## About
+{{ with site.GetPage "/cv" }}
+- [{{ .Title }}]({{ .Permalink }}){{ with resources.Get .Params.pdf }}: [PDF]({{ (. | fingerprint "md5").Permalink }}){{ end }}
+{{- end }}
+- [GitHub]({{ .Site.Params.social.github }})
+
+## Optional
+- [RSS feed]({{ "index.xml" | absURL }})
+- [Sitemap]({{ "sitemap.xml" | absURL }})
+- Usage policy: AI search answers and agents are welcome; using this content to train AI models is not. See {{ "robots.txt" | absURL }}.

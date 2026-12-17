@@ -1,4 +1,4 @@
 ---
 title: "Blog"
-description: "Tool intros for new techies"
+description: "Reflections on my Clinical Mental Health Counseling master's program, plus old Git posts for posterity."
 ---
