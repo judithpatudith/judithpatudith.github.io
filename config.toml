@@ -57,3 +57,7 @@ enableGitInfo = true
   baseName = "index"
   isPlainText = true
   rel = "alternate"
+
+# Allow {.class} lines under a paragraph, e.g. {.float-right} to wrap text around an image.
+[markup.goldmark.parser.attribute]
+  block = true
